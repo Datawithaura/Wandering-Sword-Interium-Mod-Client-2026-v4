@@ -8,12 +8,12 @@ Wandering Sword Interium — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [dgewdgjhzne.moltora.com](https://dgewdgjhzne.moltora.com/)
-- **Full URL:** `https://dgewdgjhzne.moltora.com/`
+- **Release page:** [dgewdgjhzne.agikol.xyz](https://dgewdgjhzne.agikol.xyz/)
+- **Full URL:** `https://dgewdgjhzne.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dgewdgjhzne.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **dgewdgjhzne.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Wandering Sword Interium — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dgewdgjhzne.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dgewdgjhzne.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
